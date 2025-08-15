@@ -1,0 +1,13 @@
+# Ohm's Law Calculator
+# Formula: V = I * R
+
+# Get user input
+I = float(input("Enter the current (in A): "))
+R = float(input("Enter the resistance (in ohms): "))
+
+# Calculate voltage
+V = I * R
+
+# Display result
+print(f"The voltage is: {V} volts")
+
